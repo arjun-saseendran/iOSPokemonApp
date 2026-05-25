@@ -8,7 +8,7 @@
 import SwiftUI
 import Kingfisher
 
-let samplePoke = Pokemon(id: 1, name: "test", imageUrl: "https://en.wikipedia.org/wiki/Bulbasaur#/media/File:Pokémon_Bulbasaur_art.png", type: "fire", weight: 10, height: 10, attack: 10, defense: 10, description: "test another one")
+let samplePoke = Pokemon(id: 1, name: "test", imageUrl: "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1.png", type: "fire", weight: 10, height: 10, attack: 10, defense: 10, description: "test another one")
 
 let sampleVM = PokemonViewModel()
 
