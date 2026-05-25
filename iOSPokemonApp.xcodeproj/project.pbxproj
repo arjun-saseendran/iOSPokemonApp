@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		0B72DD212FC3FD68000B4FF5 /* Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = 0B72DD202FC3FD68000B4FF5 /* Kingfisher */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		0B72DD0D2FC3FB56000B4FF5 /* iOSPokemonApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = iOSPokemonApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,6 +27,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				0B72DD212FC3FD68000B4FF5 /* Kingfisher in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +70,7 @@
 			);
 			name = iOSPokemonApp;
 			packageProductDependencies = (
+				0B72DD202FC3FD68000B4FF5 /* Kingfisher */,
 			);
 			productName = iOSPokemonApp;
 			productReference = 0B72DD0D2FC3FB56000B4FF5 /* iOSPokemonApp.app */;
@@ -94,6 +100,9 @@
 			);
 			mainGroup = 0B72DD042FC3FB56000B4FF5;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				0B72DD1F2FC3FD68000B4FF5 /* XCRemoteSwiftPackageReference "kingfisher" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 0B72DD0E2FC3FB56000B4FF5 /* Products */;
 			projectDirPath = "";
@@ -332,6 +341,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		0B72DD1F2FC3FD68000B4FF5 /* XCRemoteSwiftPackageReference "kingfisher" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/onevcat/kingfisher";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 8.9.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		0B72DD202FC3FD68000B4FF5 /* Kingfisher */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0B72DD1F2FC3FD68000B4FF5 /* XCRemoteSwiftPackageReference "kingfisher" */;
+			productName = Kingfisher;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 0B72DD052FC3FB56000B4FF5 /* Project object */;
 }
